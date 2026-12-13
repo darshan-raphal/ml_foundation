@@ -1,0 +1,417 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOKenSz1SKwKNSkx7HDkGg8",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/darshan-raphal/ml_foundation/blob/main/practice2\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "**for numpy array if one element in a array is in string every element in the array is considered as string.\n",
+        "whereas in list if any one element in a list is string that single element is a string.\n",
+        "thus numpy array can have only one datatype as its element whereas list supports multiple datatype in it.**"
+      ],
+      "metadata": {
+        "id": "f2LXl-PnsTPs"
+      }
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 3,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "PXGo_2Miq_Iz",
+        "outputId": "de6f3221-f9d4-45db-a3ba-4ea942d3e310"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "<class 'numpy.ndarray'>\n",
+            "<class 'list'>\n",
+            "<class 'numpy.str_'>\n",
+            "<class 'int'>\n"
+          ]
+        }
+      ],
+      "source": [
+        "import numpy as np\n",
+        "a=np.array([1,'2',3])\n",
+        "l=[5,6,'7']\n",
+        "print(type(a))\n",
+        "print(type(l))\n",
+        "print(type(a[0]))\n",
+        "print(type(l[1]))\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#integer input\n",
+        "a=int(input(\"Enter the element:\"))\n",
+        "a\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "lYP6K9jCtaTD",
+        "outputId": "703d33ea-570e-47d7-8013-09b5e6babab3"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Enter the element:90\n"
+          ]
+        },
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "90"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 4
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#String input\n",
+        "b=input(\"Enter the element:\")\n",
+        "b"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 52
+        },
+        "id": "c1yqIDDOzmOc",
+        "outputId": "c075b58b-7b26-4467-f341-66fb35766377"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Enter the element:Darshan\n"
+          ]
+        },
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "'Darshan'"
+            ],
+            "application/vnd.google.colaboratory.intrinsic+json": {
+              "type": "string"
+            }
+          },
+          "metadata": {},
+          "execution_count": 6
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#list input\n",
+        "c=int(input(\"Enter the element :\"))\n",
+        "res=[]\n",
+        "for _ in range (c):\n",
+        "  d=int(input(f\"Enter the {_} element :\"))\n",
+        "  res.append(d)\n",
+        "print(\"the resultant list is :\" , res)\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "CmACbL6Ez3ox",
+        "outputId": "b9729577-86b8-4b23-bc95-3a0f1580386f"
+      },
+      "execution_count": 10,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the element :4\n",
+            "Enter the 0 element :90\n",
+            "Enter the 1 element :12\n",
+            "Enter the 2 element :11\n",
+            "Enter the 3 element :14\n",
+            "the resultant list is : [90, 12, 11, 14]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#list input\n",
+        "c=int(input(\"Enter the element :\"))\n",
+        "res=[]\n",
+        "for i in range(c):\n",
+        "  d=input(f\"Enter the {i} element : \")\n",
+        "  res.append(d)\n",
+        "print(\"resultant list :\",res)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UWs_Sixe2sXW",
+        "outputId": "203e38f0-41ce-4d08-94da-efd14b28e8a9"
+      },
+      "execution_count": 13,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the element :2\n",
+            "Enter the 0 element : 99\n",
+            "Enter the 1 element : 1\n",
+            "resultant list : ['99', '1']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "np.array(res)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "t1q7cAsK3zBw",
+        "outputId": "af9d8c30-f081-4890-9fc3-5abbfe8dd334"
+      },
+      "execution_count": 14,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "array(['99', '1'], dtype='<U2')"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 14
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Efficient list input\n",
+        "a=list(map(int,input(\"Enter the element: \").split()))\n",
+        "a"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "e-stLKw-6a3H",
+        "outputId": "a43bbb60-a45e-4bde-f7a4-0a38777b01b3"
+      },
+      "execution_count": 17,
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Enter the element: 90 2 3 4 5\n"
+          ]
+        },
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "[90, 2, 3, 4, 5]"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 17
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=np.array(list(map(int,input(\"Enter the element: \" ).split())))\n",
+        "print(a)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "2ukpYZLT7U-W",
+        "outputId": "c8f02604-eb56-4ca8-d31c-4daa4bd8159a"
+      },
+      "execution_count": 22,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the element: 90 1 2 3 4 5\n",
+            "[90  1  2  3  4  5]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a[1]"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "JrL5aLQh8eVL",
+        "outputId": "60c46301-a127-4c73-cd38-aa72f65ce66b"
+      },
+      "execution_count": 23,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "np.int64(1)"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 23
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "li=[7,3,2]*2\n",
+        "print(li)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "eBuamDJH9EHR",
+        "outputId": "4e657c70-5aae-4ee6-d955-fef3a1937eff"
+      },
+      "execution_count": 24,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[7, 3, 2, 7, 3, 2]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "**list will append the same elements , how many time we assign whereas in numpyarray it multiplies**"
+      ],
+      "metadata": {
+        "id": "-VY8G4v79O7P"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a*2"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "tHxktuEx9jhf",
+        "outputId": "c4bb220a-979e-4592-fc3c-ed7e00ee1ffc"
+      },
+      "execution_count": 26,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "array([180,   2,   4,   6,   8,  10])"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 26
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=np.array([\n",
+        "    [1,1],\n",
+        "    [2,2],\n",
+        "    [3,3]\n",
+        "])\n",
+        "print(a)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "fM8g3qc89-Eq",
+        "outputId": "83ad5a66-7088-4dcd-fb5b-0ddeda88d905"
+      },
+      "execution_count": 36,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[1 1]\n",
+            " [2 2]\n",
+            " [3 3]]\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
